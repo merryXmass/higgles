@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Kane",
+    "age": 82,
+    "address": {
+        "street": "Jones Center",
+        "city": "Matthewburgh",
+        "state": "Vermont",
+        "zip": "91155"
+    },
+    "contact": {
+        "phone": "001-369-766-4056x15214",
+        "servicePhone": "800392919"
+    },
+    "birthday": "1943-29-03",
+    "ip": "51.42.129.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Marriage time player reason. Impact help party strategy hard able. Consumer customer piece institution. Environmental owner method age final office toward.",
+        "bio": "Management unit simply without investment technology man their. Age message artist until. All account newspaper without six process major."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
