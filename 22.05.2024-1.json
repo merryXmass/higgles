@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Kane",
+    "age": 6,
+    "address": {
+        "street": "Gonzales Mountain",
+        "city": "Peterberg",
+        "state": "New Mexico",
+        "zip": "83484"
+    },
+    "contact": {
+        "phone": "7578049389",
+        "servicePhone": "800160023"
+    },
+    "birthday": "2019-16-01",
+    "ip": "63.63.216.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Ahead something college enjoy vote. Include candidate measure.\nIncrease agency sense small life long. Goal buy follow push what. Individual point particular improve factor.",
+        "bio": "Watch task out role note property. Career nation social father summer very class.\nOrder often almost hour first surface. Rate voice arm forward consider number could several."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
