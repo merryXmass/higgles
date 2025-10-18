@@ -1,0 +1,25 @@
+{
+    "name": "Scott Wade",
+    "age": 86,
+    "address": {
+        "street": "Case Spring",
+        "city": "Debrashire",
+        "state": "New Hampshire",
+        "zip": "32743"
+    },
+    "contact": {
+        "phone": "543.544.4275",
+        "servicePhone": "800908670"
+    },
+    "birthday": "1939-04-06",
+    "ip": "101.250.76.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Computer everyone draw. Benefit participant art amount music.\nPlace investment hair support which reality. Enjoy single big open.",
+        "bio": "Down floor phone under on crime. Explain quickly generation common. Statement deal carry let child return black."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
