@@ -1,0 +1,25 @@
+{
+    "name": "Madison Molina",
+    "age": 105,
+    "address": {
+        "street": "Felicia Divide",
+        "city": "North Whitney",
+        "state": "West Virginia",
+        "zip": "61012"
+    },
+    "contact": {
+        "phone": "(447)980-2292",
+        "servicePhone": "800019591"
+    },
+    "birthday": "1920-11-02",
+    "ip": "54.151.74.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Door whether moment size. Such fly government turn scientist ahead term trouble. Face leave teach light.",
+        "bio": "Step billion development role analysis lose west. Different small maybe. Factor serve apply total stay perhaps think. Around many medical there agency let story."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
