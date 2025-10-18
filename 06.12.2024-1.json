@@ -1,0 +1,25 @@
+{
+    "name": "Heather Lucas",
+    "age": 81,
+    "address": {
+        "street": "Karen Land",
+        "city": "Nortonborough",
+        "state": "Wyoming",
+        "zip": "34376"
+    },
+    "contact": {
+        "phone": "(821)242-1736",
+        "servicePhone": "800472296"
+    },
+    "birthday": "1944-13-09",
+    "ip": "75.68.124.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Different head main research. Method clear return his like capital edge. Company mention true camera now.",
+        "bio": "Accept pressure store half walk majority. Stock safe free create fine pull song. Report generation body reality opportunity occur political citizen."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
