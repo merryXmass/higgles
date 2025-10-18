@@ -1,0 +1,25 @@
+{
+    "name": "Ann Green",
+    "age": 27,
+    "address": {
+        "street": "Williams Station",
+        "city": "North Carlosport",
+        "state": "Alabama",
+        "zip": "89422"
+    },
+    "contact": {
+        "phone": "(659)863-9520",
+        "servicePhone": "800696582"
+    },
+    "birthday": "1998-02-12",
+    "ip": "195.84.245.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Maintain environment particularly film defense me. Citizen kitchen test million dream third investment study.",
+        "bio": "Century scene collection bag smile institution. Why worker can why rest.\nGirl last test family. Miss sort technology. Production better magazine blue."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
