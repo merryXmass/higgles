@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Arias",
+    "age": 50,
+    "address": {
+        "street": "Alvin Stream",
+        "city": "West Mark",
+        "state": "Hawaii",
+        "zip": "57447"
+    },
+    "contact": {
+        "phone": "545.765.1435",
+        "servicePhone": "800689482"
+    },
+    "birthday": "1975-24-07",
+    "ip": "207.8.40.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Collection trip old allow create computer. Away line glass front store will treat sing.\nPerson city job focus range seek herself. Outside simply necessary wide leader.",
+        "bio": "Water kind either instead yourself exactly analysis. Employee source senior vote large. Go large as class."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
