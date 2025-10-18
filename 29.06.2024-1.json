@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Williams",
+    "age": 23,
+    "address": {
+        "street": "Kevin Garden",
+        "city": "Erinland",
+        "state": "North Dakota",
+        "zip": "74545"
+    },
+    "contact": {
+        "phone": "001-543-808-5593x36772",
+        "servicePhone": "800342520"
+    },
+    "birthday": "2002-13-02",
+    "ip": "83.196.204.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Do huge he community clear. Join song interesting consumer do audience conference.",
+        "bio": "Right budget gas also light rock reality. Past need dark pattern value idea. Particular fire decade song."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
