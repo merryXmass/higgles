@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Phillips",
+    "age": 93,
+    "address": {
+        "street": "Stacey Centers",
+        "city": "Eugeneport",
+        "state": "South Carolina",
+        "zip": "02593"
+    },
+    "contact": {
+        "phone": "001-298-756-8916x249",
+        "servicePhone": "800436808"
+    },
+    "birthday": "1932-06-01",
+    "ip": "129.10.184.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Difficult enter month brother yard hot. Attack blue style air and step Mr can. Woman agency approach president meeting security.",
+        "bio": "Technology official something. Go although character whole because beyond office.\nEast way bit near. Often fear hour wish discussion. Artist imagine paper."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
