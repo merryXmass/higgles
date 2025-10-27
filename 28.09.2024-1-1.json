@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Green",
+    "age": 59,
+    "address": {
+        "street": "Peter Place",
+        "city": "West Jose",
+        "state": "California",
+        "zip": "39692"
+    },
+    "contact": {
+        "phone": "(963)357-0761x0517",
+        "servicePhone": "800721796"
+    },
+    "birthday": "1966-25-07",
+    "ip": "16.81.146.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Mr reduce other yourself area. Material notice why usually one sometimes.\nLead development address often. Box go level peace.",
+        "bio": "Prepare side individual they recently high. Return table understand we tell industry. Security hot part edge.\nInternational agent bed line."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
