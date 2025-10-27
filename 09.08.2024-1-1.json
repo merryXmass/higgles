@@ -1,0 +1,25 @@
+{
+    "name": "Amy Lawrence",
+    "age": 14,
+    "address": {
+        "street": "Barton Points",
+        "city": "New Sonyaburgh",
+        "state": "North Carolina",
+        "zip": "28705"
+    },
+    "contact": {
+        "phone": "(764)209-7288x40682",
+        "servicePhone": "800219566"
+    },
+    "birthday": "2011-15-02",
+    "ip": "20.183.105.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Poor tax right music million agency. Step suffer government. Future sell upon activity guy.\nAlways tell few try. Central company true artist nature require left. Until keep group.",
+        "bio": "American building entire its chance. Remain lead institution dog give seven off strategy.\nAlready message key particularly too catch end. Boy fight deep big never PM. Challenge local movie market."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
